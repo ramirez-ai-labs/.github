@@ -2,7 +2,7 @@
 
 Production AI that is measured, not just demoed. Every project here ships with its evaluation: retrieval metrics, LLM judges, red-team suites, and the negative results that shaped what got built.
 
-Built by [Victor Ramirez](https://ramirezailabs.com): Director, Developer & Platform Experience at Moody's Analytics, UC Berkeley MIDS.
+Built by [Victor Ramirez](https://ramirezailabs.com): Director of Delivery, PDLC / Forward Deployed Engineering at Moody's Analytics, UC Berkeley MIDS.
 
 ## Live in production
 
